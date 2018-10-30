@@ -2,6 +2,7 @@
 
   * You can use prebuilt dependencies for your builds https://github.com/tkblack/hellorig-deps/releases.
   * If you just want change file icon or description don't need to compile, you can use tools like Resource Hacker.
+
 **MSYS2 64 bit**
 Use mingw64.exe shell. Necessary MSYS2 packages:
 ```
