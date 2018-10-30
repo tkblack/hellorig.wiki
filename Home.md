@@ -1,4 +1,4 @@
 * Build
- * Ubuntu
- * Windows
- * CentOS
+  * Ubuntu
+  * Windows
+  * CentOS
