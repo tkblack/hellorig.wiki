@@ -1,1 +1,4 @@
-Welcome to the hellorig wiki!
+* Build
+ * Ubuntu
+ * Windows
+ * CentOS
