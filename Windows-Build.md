@@ -21,6 +21,6 @@ mkdir build && cd build
 cmake .. -G "MinGW Makefiles" -DHELLORIG_DEPS=c:/hellorig-deps/gcc/x64    
 make 
 ```
-Additional CMake options
+**Additional CMake options**
   * -DWITH_LIBCPUID=OFF Disable libcpuid. Auto configuration of CPU after this will be very limited.
   * -DWITH_HTTPD=ON Build with built in http server and API.
