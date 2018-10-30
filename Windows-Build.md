@@ -1,8 +1,8 @@
-Use MSYS2 required libuv build and cmake.
+**Use MSYS2 required libuv build and cmake.**
 
   * You can use prebuilt dependencies for your builds https://github.com/tkblack/hellorig-deps/releases.
   * If you just want change file icon or description don't need to compile, you can use tools like Resource Hacker.
-MSYS2 64 bit
+**MSYS2 64 bit**
 Use mingw64.exe shell. Necessary MSYS2 packages:
 ```
 pacman -Sy           
@@ -11,7 +11,7 @@ pacman -S make
 pacman -S mingw-w64-x86_64-cmake    
 pacman -S mingw-w64-x86_64-pkg-config
 ```
-CMake build:
+**CMake build:**
 ```
 git clone https://github.com/tkblack/hellorig.git   
 cd hellorig 
