@@ -1,3 +1,3 @@
 * [Ubuntu](https://github.com/tkblack/hellorig/wiki/Ubuntu-Build)
-* Windows
-* CentOS
+* [Windows](https://github.com/tkblack/hellorig/wiki/Windows-Build)
+* [CentOS](https://github.com/tkblack/hellorig/wiki/CentOS-Build)
